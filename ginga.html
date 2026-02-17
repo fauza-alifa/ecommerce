@@ -1,0 +1,1811 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Ginga Loose Leaf</title>
+    <link
+      rel="shortcut icon"
+      href="assets/Tea_Associates_Logo_-_White_220x.svg"
+      type="image/x-icon"
+    />
+    <!-- Remix Icon -->
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/remixicon/4.6.0/remixicon.min.css"
+      integrity="sha512-XcIsjKMcuVe0Ucj/xgIXQnytNwBttJbNjltBV18IOnru2lDPe9KRRyvCXw6Y5H415vbBLRm8+q6fmLUU7DfO6Q=="
+      crossorigin="anonymous"
+      referrerpolicy="no-referrer"
+    />
+    <!-- CSS -->
+    <link rel="stylesheet" href="src/output.css" />
+  </head>
+  <body class="font-federo overflow-x-hidden [&::-webkit-scrollbar]:hidden">
+    <!-- Navbar -->
+    <header
+      class="relative text-white px-4 py-6 flex justify-between items-center bg-transparent lg:bg-black/30 lg:border-b"
+    >
+      <div
+        class="border py-2 px-3 bg-black/20 rounded-4xl hover:scale-110 transition-all ease-in-out lg:hidden"
+      >
+        <a href="#" id="menu"><i class="ri-menu-line"></i></a>
+      </div>
+
+      <!-- Navbar Mobile -->
+      <nav
+        id="navbar"
+        class="fixed text-gray-500 hidden flex flex-col top-0 left-0 right-0 text-center bg-white px-10 py-10 border-b border-amber-200 gap-y-4 z-50 transform -translate-y-full transition-transform duration-500 ease-out"
+      >
+        <!-- Close Button -->
+        <div class="absolute text-left top-7 left-6">
+          <a href="#" class="text-2xl lg:hidden">
+            <i
+              id="close-nav"
+              class="ri-close-line inline-block transition-transform duration-700 hover:text-black hover:scale-125 hover:rotate-180"
+            >
+            </i>
+          </a>
+        </div>
+
+        <!-- Shop Link -->
+        <a
+          href="shop-all.html"
+          class="btn-style font-semibold text-gray-700 hover:text-amber-700 transition-all duration-500 ease-out relative group/nav mx-8 py-4 overflow-hidden"
+        >
+          <span class="relative z-10 flex items-center justify-center gap-3">
+            <i
+              class="ri-store-2-line text-lg opacity-0 -translate-x-4 group-hover/nav:opacity-100 group-hover/nav:translate-x-0 transition-all duration-300"
+            ></i>
+            Shop
+            <i
+              class="ri-arrow-right-s-line text-lg opacity-0 translate-x-4 group-hover/nav:opacity-100 group-hover/nav:translate-x-0 transition-all duration-300"
+            ></i>
+          </span>
+          <!-- Underline effect -->
+          <div
+            class="absolute bottom-0 left-1/2 transform -translate-x-1/2 w-0 h-0.5 bg-linear-to-r from-amber-400 to-amber-600 group-hover/nav:w-3/4 transition-all duration-500"
+          ></div>
+        </a>
+
+        <!-- About Link -->
+        <a
+          href="about.html"
+          class="btn-style font-semibold text-gray-700 hover:text-amber-700 transition-all duration-500 ease-out relative group/nav mx-8 py-4 overflow-hidden"
+        >
+          <span class="relative z-10 flex items-center justify-center gap-3">
+            <i
+              class="ri-information-line text-lg opacity-0 -translate-x-4 group-hover/nav:opacity-100 group-hover/nav:translate-x-0 transition-all duration-300"
+            ></i>
+            About
+            <i
+              class="ri-arrow-right-s-line text-lg opacity-0 translate-x-4 group-hover/nav:opacity-100 group-hover/nav:translate-x-0 transition-all duration-300"
+            ></i>
+          </span>
+          <div
+            class="absolute bottom-0 left-1/2 transform -translate-x-1/2 w-0 h-0.5 bg-linear-to-r from-amber-400 to-amber-600 group-hover/nav:w-3/4 transition-all duration-500"
+          ></div>
+        </a>
+
+        <!-- Contact Link -->
+        <a
+          href="#contact"
+          class="btn-style font-semibold text-gray-700 hover:text-amber-700 transition-all duration-500 ease-out relative group/nav mx-8 py-4 overflow-hidden"
+        >
+          <span class="relative z-10 flex items-center justify-center gap-3">
+            <i
+              class="ri-contacts-line text-lg opacity-0 -translate-x-4 group-hover/nav:opacity-100 group-hover/nav:translate-x-0 transition-all duration-300"
+            ></i>
+            Contact
+            <i
+              class="ri-arrow-right-s-line text-lg opacity-0 translate-x-4 group-hover/nav:opacity-100 group-hover/nav:translate-x-0 transition-all duration-300"
+            ></i>
+          </span>
+          <div
+            class="absolute bottom-0 left-1/2 transform -translate-x-1/2 w-0 h-0.5 bg-linear-to-r from-amber-400 to-amber-600 group-hover/nav:w-3/4 transition-all duration-500"
+          ></div>
+        </a>
+
+        <!-- Login Button -->
+        <a href="login.html" class="inline-block pt-10 group">
+          <button
+            class="relative text-black bg-linear-to-r from-amber-100 to-amber-50 py-4 px-20 uppercase text-sm font-medium btn-style hover:px-30 transition-all duration-500 ease-out overflow-hidden"
+          >
+            <span class="relative z-10 flex items-center gap-2">
+              <span
+                class="group-hover:tracking-widest transition-all duration-500"
+              >
+                log in
+              </span>
+            </span>
+
+            <div
+              class="absolute inset-0 bg-linear-to-r from-amber-200 to-amber-100 transform -translate-x-full group-hover:translate-x-0 transition-transform duration-700"
+            ></div>
+
+            <div
+              class="absolute inset-0 border-2 border-transparent group-hover:border-amber-300 rounded-2xl transition-all duration-300"
+            ></div>
+          </button>
+        </a>
+
+        <!-- Create Account -->
+        <div class="text-black group/account">
+          <p
+            class="relative inline-flex items-center justify-center gap-2 px-8 py-3"
+          >
+            <span class="text-gray-600 text-sm">no account yet?</span>
+            <a href="login.html" class="relative group/span">
+              <span
+                class="relative z-10 font-semibold text-blue-600 hover:text-blue-700 transition-colors duration-300 flex items-center gap-1"
+              >
+                create account
+              </span>
+              <!-- Double underline effect -->
+              <span
+                class="absolute -bottom-1 left-0 w-full h-0.5 bg-blue-200/50 transform scale-x-0 group-hover/span:scale-x-100 transition-transform duration-500 origin-left"
+              ></span>
+              <span
+                class="absolute -bottom-1 left-0 w-0 h-0.5 bg-blue-500 group-hover/span:w-full transition-all duration-500 delay-100"
+              ></span>
+            </a>
+          </p>
+        </div>
+      </nav>
+
+      <!-- Desktop Navbar -->
+      <nav class="hidden lg:flex items-center space-x-8">
+        <a
+          href="shop-all.html"
+          class="text-white hover:text-amber-100 transition-colors duration-300 relative group/nav"
+        >
+          <span class="flex items-center gap-2 mr-4"> Shop </span>
+          <div
+            class="absolute bottom-0 left-0 w-0 h-0.5 bg-amber-100 group-hover/nav:w-full transition-all duration-500"
+          ></div>
+        </a>
+
+        <a
+          href="about.html"
+          class="text-white hover:text-amber-100 transition-colors duration-300 relative group/nav"
+        >
+          <span class="flex items-center gap-2 mr-4"> About </span>
+          <div
+            class="absolute bottom-0 left-0 w-0 h-0.5 bg-amber-100 group-hover/nav:w-full transition-all duration-500"
+          ></div>
+        </a>
+
+        <a
+          href="#contact"
+          class="text-white hover:text-amber-100 transition-colors duration-300 relative group/nav"
+        >
+          <span class="flex items-center gap-2 mr-4"> Contact </span>
+          <div
+            class="absolute bottom-0 left-0 w-0 h-0.5 bg-amber-100 group-hover/nav:w-full transition-all duration-500"
+          ></div>
+        </a>
+      </nav>
+
+      <!-- Logo -->
+      <div class="absolute left-1/2 transform -translate-x-1/2 z-10">
+        <a
+          href="index.html"
+          class="w-18 h-18 bg-black/20 rounded-full flex items-center justify-center p-1 border-2 border-white hover:scale-110 transition-all ease-in-out lg:w-20 lg:h-20 lg:bg-transparent lg:border-0 group/logo"
+        >
+          <img
+            src="assets/Tea_Associates_Logo_-_White_220x.svg"
+            alt="Artisan Tea Logo"
+            class="max-w-full h-auto group-hover/logo:scale-105 transition-transform duration-500"
+          />
+        </a>
+      </div>
+
+      <!-- Desktop Right -->
+      <div class="hidden lg:flex items-center ml-96 pl-96">
+        <a href="login.html" class="inline-block group">
+          <button
+            class="relative text-black bg-linear-to-r from-amber-100 to-amber-50 py-2 px-6 uppercase text-sm font-medium btn-style hover:shadow-lg transition-all duration-500 ease-out overflow-hidden"
+          >
+            <span class="relative z-10 flex items-center gap-2">
+              <span
+                class="group-hover:tracking-wider transition-all duration-300"
+              >
+                log in
+              </span>
+              <i
+                class="ri-arrow-right-line text-sm opacity-0 group-hover:opacity-100 group-hover:translate-x-1 transition-all duration-300"
+              ></i>
+            </span>
+            <div
+              class="absolute inset-0 bg-linear-to-r from-amber-200 to-amber-100 transform -translate-x-full group-hover:translate-x-0 transition-transform duration-700"
+            ></div>
+            <div
+              class="absolute inset-0 border-2 border-transparent group-hover:border-amber-300 rounded-2xl transition-all duration-300"
+            ></div>
+          </button>
+        </a>
+      </div>
+
+      <div
+        id="cart"
+        class="border py-2 px-3 bg-black/20 rounded-4xl hover:scale-110 transition-all ease-in-out"
+      >
+        <a href="#"><i class="ri-shopping-bag-line"></i></a>
+      </div>
+
+      <span
+        id="cart-count"
+        class="absolute top-5 right-2 bg-white text-black text-xs rounded-full w-5 h-5 flex items-center justify-center"
+        >0
+      </span>
+
+      <!-- Cart -->
+      <nav
+        id="cart-nav"
+        class="fixed text-gray-500 hidden flex flex-col top-0 left-0 right-0 text-center bg-white px-10 py-10 border-b border-amber-200 gap-y-4 z-50 transform -translate-y-full transition-transform duration-500 ease-out"
+      >
+        <!-- Close Button -->
+        <div class="absolute text-left top-7 right-6">
+          <a href="#" class="text-2xl">
+            <i
+              id="close-cart"
+              class="ri-close-line inline-block transition-transform duration-700 hover:text-black hover:scale-125 hover:rotate-180"
+            >
+            </i>
+          </a>
+        </div>
+
+        <!-- Head -->
+        <div class="flex space-x-10 border-b pb-5">
+          <h3 class="text-2xl">Cart</h3>
+          <a href="shop-all.html" class="inline-block group">
+            <button
+              class="relative text-black bg-linear-to-r from-amber-100 to-amber-50 py-2 px-6 uppercase text-sm font-medium btn-style hover:shadow-lg transition-all duration-500 ease-out overflow-hidden"
+            >
+              <span class="relative z-10 flex items-center gap-2">
+                <span
+                  class="group-hover:tracking-wider transition-all duration-300"
+                >
+                  continue shopping
+                </span>
+                <i
+                  class="ri-arrow-right-line text-sm opacity-0 group-hover:opacity-100 group-hover:translate-x-1 transition-all duration-300"
+                ></i>
+              </span>
+              <div
+                class="absolute inset-0 bg-linear-to-r from-amber-200 to-amber-100 transform -translate-x-full group-hover:translate-x-0 transition-transform duration-700"
+              ></div>
+              <div
+                class="absolute inset-0 border-2 border-transparent group-hover:border-amber-300 rounded-2xl transition-all duration-300"
+              ></div>
+            </button>
+          </a>
+        </div>
+
+        <!-- Card -->
+        <div
+          id="cart-items-container"
+          class="max-h-80 overflow-y-auto text-center px-2"
+        >
+          <div class="py-12">
+            <i class="ri-shopping-bag-line text-4xl text-gray-300 mb-4"></i>
+            <p class="text-gray-500">Your cart is empty</p>
+            <a href="shop-all.html" class="inline-block mt-4 group">
+              <button
+                class="relative text-black bg-linear-to-r from-amber-100 to-amber-50 py-2 px-6 uppercase text-sm font-medium btn-style hover:shadow-lg transition-all duration-500 ease-out overflow-hidden"
+              >
+                <span class="relative z-10 flex items-center gap-2">
+                  <span
+                    class="group-hover:tracking-wider transition-all duration-300"
+                  >
+                    start shopping
+                  </span>
+                  <i
+                    class="ri-arrow-right-line text-sm opacity-0 group-hover:opacity-100 group-hover:translate-x-1 transition-all duration-300"
+                  ></i>
+                </span>
+                <div
+                  class="absolute inset-0 bg-linear-to-r from-amber-200 to-amber-100 transform -translate-x-full group-hover:translate-x-0 transition-transform duration-700"
+                ></div>
+                <div
+                  class="absolute inset-0 border-2 border-transparent group-hover:border-amber-300 rounded-2xl transition-all duration-300"
+                ></div>
+              </button>
+            </a>
+          </div>
+        </div>
+
+        <!-- Bottom -->
+        <div id="cart-bottom" class="flex flex-col">
+          <div class="flex justify-between py-5">
+            <p class="font-sans">Sub Total</p>
+            <p id="cart-subtotal" class="font-sans">$0.00</p>
+          </div>
+          <a href="checkout.html" class="inline-block pt-5 group">
+            <button
+              class="relative text-black bg-linear-to-r from-amber-100 to-amber-50 py-4 px-20 uppercase text-sm font-medium btn-style hover:px-30 transition-all duration-500 ease-out overflow-hidden"
+            >
+              <span class="relative z-10 flex items-center gap-2">
+                <span
+                  class="group-hover:tracking-widest transition-all duration-500"
+                >
+                  check out
+                </span>
+              </span>
+
+              <div
+                class="absolute inset-0 bg-linear-to-r from-amber-200 to-amber-100 transform -translate-x-full group-hover:translate-x-0 transition-transform duration-700"
+              ></div>
+
+              <div
+                class="absolute inset-0 border-2 border-transparent group-hover:border-amber-300 rounded-2xl transition-all duration-300"
+              ></div>
+            </button>
+          </a>
+        </div>
+      </nav>
+    </header>
+
+    <!-- Main Part -->
+    <section class="lg:grid lg:grid-cols-2">
+      <!-- Product Picture -->
+      <div class="px-4" id="productGallery">
+        <div class="mb-4">
+          <img
+            id="mainImage"
+            src="assets/ginga.webp"
+            alt=""
+            class="w-full rounded-lg"
+          />
+        </div>
+
+        <div class="flex gap-2">
+          <button
+            onclick="changeImage('assets/ginga.webp', this)"
+            class="flex-1 max-w-20"
+            type="button"
+          >
+            <img
+              src="assets/ginga.webp"
+              alt=""
+              class="w-full rounded border-2 border-amber-500 opacity-100"
+            />
+          </button>
+
+          <button
+            onclick="changeImage('assets/ginga (1).webp', this)"
+            class="flex-1 max-w-20"
+            type="button"
+          >
+            <img
+              src="assets/ginga (1).webp"
+              alt=""
+              class="w-full rounded border-2 border-transparent opacity-50 hover:opacity-75"
+            />
+          </button>
+
+          <button
+            onclick="changeImage('assets/ginga (2).webp', this)"
+            class="flex-1 max-w-20"
+            type="button"
+          >
+            <img
+              src="assets/ginga (2).webp"
+              alt=""
+              class="w-full rounded border-2 border-transparent opacity-50 hover:opacity-75"
+            />
+          </button>
+        </div>
+      </div>
+
+      <!-- Details -->
+      <div class="px-4">
+        <div
+          class="relative space-y-4 py-5 md:flex md:justify-between md:items-center"
+        >
+          <h1 class="text-4xl">Ginga Loose Leaf</h1>
+          <a href="#" class="text-gray-500 font-sans flex items-center"
+            ><i class="ri-share-line mr-4 text-2xl"></i>Share</a
+          >
+          <!-- Social Media -->
+          <div
+            class="absolute flex space-x-2 py-3 px-4 bg-white border transition-all ease-in-out duration-500 md:right-0 md:-bottom-10"
+          >
+            <!-- Facebook -->
+            <a href="#" class="group/facebook relative">
+              <div
+                class="w-10 h-10 bg-gray-100 rounded-full flex items-center justify-center group-hover/facebook:bg-linear-to-br group-hover/facebook:from-blue-400 group-hover/facebook:to-blue-600 transition-all duration-500 ease-out shadow-sm group-hover/facebook:shadow-lg group-hover/facebook:-translate-y-1"
+              >
+                <i
+                  class="ri-facebook-fill text-lg text-gray-700 group-hover/facebook:text-white transition-all duration-500 group-hover/facebook:scale-110"
+                ></i>
+              </div>
+            </a>
+            <!-- Twitter -->
+            <a href="#" class="group/twitter relative">
+              <div
+                class="w-10 h-10 bg-gray-100 rounded-full flex items-center justify-center group-hover/twitter:bg-linear-to-br group-hover/twitter:from-blue-300 group-hover/twitter:via-gray-950 group-hover/twitter:to-black transition-all duration-500 ease-out shadow-sm group-hover/twitter:shadow-lg group-hover/twitter:-translate-y-1"
+              >
+                <i
+                  class="ri-twitter-x-line text-lg text-gray-700 group-hover/twitter:text-white transition-all duration-500 group-hover/twitter:scale-110"
+                ></i>
+              </div>
+            </a>
+            <!-- Pinterest -->
+            <a href="#" class="group/pinterest relative">
+              <div
+                class="w-10 h-10 bg-gray-100 rounded-full flex items-center justify-center group-hover/pinterest:bg-linear-to-br group-hover/pinterest:from-red-500 group-hover/pinterest:to-red-600 transition-all duration-500 ease-out shadow-sm group-hover/pinterest:shadow-lg group-hover/pinterest:-translate-y-1"
+              >
+                <i
+                  class="ri-pinterest-line text-lg text-gray-700 group-hover/pinterest:text-white transition-all duration-500 group-hover/pinterest:scale-110"
+                ></i>
+              </div>
+            </a>
+            <!-- Link -->
+            <a href="#" class="group/link relative">
+              <div
+                class="w-10 h-10 bg-gray-100 rounded-full flex items-center justify-center group-hover/link:bg-black transition-all duration-500 ease-out shadow-sm group-hover/link:shadow-lg group-hover/link:-translate-y-1"
+              >
+                <i
+                  class="ri-link text-lg text-gray-700 group-hover/link:text-white transition-all duration-500 group-hover/link:scale-110"
+                ></i>
+              </div>
+            </a>
+          </div>
+        </div>
+
+        <p class="font-sans text-2xl border-b pb-5">$25.00</p>
+
+        <div class="py-5 border-b space-y-3">
+          <h4 class="text-lg">Size</h4>
+          <div class="font-sans flex space-x-5">
+            <a
+              class="hover:underline transition-all ease-in-out duration-500"
+              href="#"
+              >50g</a
+            >
+            <a
+              class="hover:underline transition-all ease-in-out duration-500"
+              href="#"
+              >100g</a
+            >
+            <a
+              class="hover:underline transition-all ease-in-out duration-500"
+              href="#"
+              >250g</a
+            >
+            <a
+              class="hover:underline transition-all ease-in-out duration-500"
+              href="#"
+              >500g</a
+            >
+            <a
+              class="hover:underline transition-all ease-in-out duration-500"
+              href="#"
+              >1kg</a
+            >
+          </div>
+        </div>
+
+        <div class="py-8">
+          <div
+            class="flex flex-col sm:flex-row justify-between items-center gap-6 mb-8"
+          >
+            <!-- Quantity -->
+            <div
+              class="flex items-center bg-amber-50 border border-amber-200 rounded-2xl p-1 group/quantity"
+            >
+              <button
+                class="w-10 h-10 flex items-center justify-center text-gray-700 hover:text-amber-700 hover:bg-amber-100 rounded-xl transition-all duration-300 text-xl font-bold"
+                aria-label="Decrease quantity"
+              >
+                -
+              </button>
+
+              <div class="mx-4">
+                <p
+                  class="text-2xl font-bold text-gray-800 group-hover/quantity:text-amber-700 transition-colors duration-300"
+                >
+                  1
+                </p>
+                <p class="text-xs text-gray-500 text-center mt-1">Quantity</p>
+              </div>
+
+              <button
+                class="w-10 h-10 flex items-center justify-center text-gray-700 hover:text-amber-700 hover:bg-amber-100 rounded-xl transition-all duration-300 text-xl font-bold"
+                aria-label="Increase quantity"
+              >
+                +
+              </button>
+            </div>
+
+            <!-- Add to Cart -->
+            <button
+              onclick="
+                addToCart({
+                  name: 'Ginga Loose Leaf',
+                  price: 25.0,
+                  image: 'assets/ginga (1).webp',
+                  size: '50G',
+                })
+              "
+              class="relative bg-linear-to-r from-amber-500 to-amber-600 text-white py-4 px-8 uppercase font-semibold rounded-2xl hover:from-amber-600 hover:to-amber-700 hover:shadow-xl hover:border-3 hover:border-amber-200 hover:-translate-y-1 transition-all duration-500 ease-out overflow-hidden group/cart flex items-center gap-3"
+            >
+              <span class="relative z-10 flex items-center gap-2">
+                <i class="ri-shopping-cart-2-line"></i>
+                <span
+                  class="group-hover/cart:tracking-wider transition-all duration-300"
+                >
+                  add to cart
+                </span>
+              </span>
+
+              <!-- Hover effect -->
+              <div
+                class="absolute inset-0 bg-linear-to-r from-amber-600 to-amber-700 transform -translate-x-full group-hover/cart:translate-x-0 transition-transform duration-700"
+              ></div>
+            </button>
+          </div>
+
+          <div class="space-y-4">
+            <div class="space-y-3 font-sans">
+              <!-- Option 1 -->
+              <label
+                class="flex items-center gap-3 p-4 border-2 border-amber-200 rounded-xl cursor-pointer hover:border-amber-300 has-checked:border-amber-500 has-checked:bg-amber-50 transition-all ease-in-out duration-300"
+              >
+                <input
+                  type="radio"
+                  name="subscription"
+                  class="peer sr-only"
+                  checked
+                />
+                <div
+                  class="w-5 h-5 border-2 border-amber-400 rounded-full peer-checked:bg-amber-500 peer-checked:border-amber-500 flex items-center justify-center"
+                >
+                  <div
+                    class="w-2 h-2 bg-white rounded-full peer-checked:block hidden"
+                  ></div>
+                </div>
+                <div class="flex-1">
+                  <div class="font-medium text-gray-800">One-time Purchase</div>
+                  <div class="text-sm text-gray-600">
+                    Pay once, no commitment
+                  </div>
+                </div>
+                <div class="font-bold text-amber-700">$25.00</div>
+              </label>
+
+              <h3 class="text-lg font-federo">Subcribe & Save :</h3>
+
+              <!-- Option 2 -->
+              <label
+                class="flex items-center gap-3 p-4 border-2 border-amber-200 rounded-xl cursor-pointer hover:border-amber-300 has-checked:border-amber-500 has-checked:bg-amber-50 transition-all ease-in-out duration-300"
+              >
+                <input type="radio" name="subscription" class="peer sr-only" />
+                <div
+                  class="w-5 h-5 border-2 border-amber-400 rounded-full peer-checked:bg-amber-500 peer-checked:border-amber-500 flex items-center justify-center"
+                >
+                  <div
+                    class="w-2 h-2 bg-white rounded-full peer-checked:block hidden"
+                  ></div>
+                </div>
+                <div class="flex-1">
+                  <div class="font-medium text-gray-800">
+                    Delivery every 3 months
+                  </div>
+                </div>
+                <div class="font-bold text-amber-700">$22.50</div>
+              </label>
+
+              <!-- Option 3 -->
+              <label
+                class="flex items-center gap-3 p-4 border-2 border-amber-200 rounded-xl cursor-pointer hover:border-amber-300 has-checked:border-amber-500 has-checked:bg-amber-50 transition-all ease-in-out duration-300"
+              >
+                <input type="radio" name="subscription" class="peer sr-only" />
+                <div
+                  class="w-5 h-5 border-2 border-amber-400 rounded-full peer-checked:bg-amber-500 peer-checked:border-amber-500 flex items-center justify-center"
+                >
+                  <div
+                    class="w-2 h-2 bg-white rounded-full peer-checked:block hidden"
+                  ></div>
+                </div>
+                <div class="flex-1">
+                  <div class="font-medium text-gray-800">
+                    Delivery every 6 months
+                  </div>
+                </div>
+                <div class="font-bold text-amber-700">$22.50</div>
+              </label>
+            </div>
+          </div>
+        </div>
+
+        <p class="py-5 font-sans">Auto-renews, skip or cancel anytime.</p>
+
+        <!-- Accordion -->
+        <div class="py-5 lg:hidden space-y-4">
+          <details
+            class="group bg-white rounded-xl border border-amber-200 overflow-hidden"
+          >
+            <summary
+              class="list-none p-4 cursor-pointer flex justify-between items-center hover:bg-amber-50"
+            >
+              <h6 class="font-bold text-gray-800">Description</h6>
+              <i
+                class="ri-arrow-down-wide-line group-open:rotate-180 transition-transform duration-300 text-amber-600"
+              ></i>
+            </summary>
+            <div class="px-4 pt-6 pb-4 -mt-2 space-y-4 font-sans">
+              <p>
+                A vibrant herbal blend designed to energise and refresh. Packed
+                with warming ginger and citrusy lemongrass, supporting
+                digestion, and brimming with antioxidant properties.
+              </p>
+            </div>
+          </details>
+
+          <details
+            class="group bg-white rounded-xl border border-amber-200 overflow-hidden"
+          >
+            <summary
+              class="list-none p-4 cursor-pointer flex justify-between items-center hover:bg-amber-50"
+            >
+              <h6 class="font-bold text-gray-800">Ingredients</h6>
+              <i
+                class="ri-arrow-down-wide-line group-open:rotate-180 transition-transform duration-300 text-amber-600"
+              ></i>
+            </summary>
+            <div class="px-4 pt-6 pb-4 -mt-2 space-y-4 font-sans">
+              <p>Ginger and lemongrass.</p>
+              <p>Store in a cool, dry place.</p>
+            </div>
+          </details>
+
+          <details
+            class="group bg-white rounded-xl border border-amber-200 overflow-hidden"
+          >
+            <summary
+              class="list-none p-4 cursor-pointer flex justify-between items-center hover:bg-amber-50"
+            >
+              <h6 class="font-bold text-gray-800">Brewing</h6>
+              <i
+                class="ri-arrow-down-wide-line group-open:rotate-180 transition-transform duration-300 text-amber-600"
+              ></i>
+            </summary>
+            <div class="px-4 pt-6 pb-4 -mt-2 space-y-4 font-sans">
+              <p>
+                Add 1 teaspoon of loose leaf tea per cup. Brew for 3-5 minutes.
+              </p>
+              <p>
+                We are committed to using only the highest quality whole tea
+                leaves and ingredients. Letting your tea leaves steep for the
+                recommended duration allows the ingredients to fully infuse,
+                achieving optimal taste and health benefits.
+              </p>
+              <p>
+                Serve tea immediately or chill your Ginga tea in the fridge –
+                add ice, sliced lemon and cut up fruit for a refreshing summer
+                drink. For more fizz, add sparkling mineral or soda water for
+                non-alcoholic or Prosecco for that extra kick.
+              </p>
+            </div>
+          </details>
+
+          <details
+            class="group bg-white rounded-xl border border-amber-200 overflow-hidden"
+          >
+            <summary
+              class="list-none p-4 cursor-pointer flex justify-between items-center hover:bg-amber-50"
+            >
+              <h6 class="font-bold text-gray-800">Packaging</h6>
+              <i
+                class="ri-arrow-down-wide-line group-open:rotate-180 transition-transform duration-300 text-amber-600"
+              ></i>
+            </summary>
+            <div class="px-4 pt-6 pb-4 -mt-2 space-y-4 font-sans">
+              <ul class="ml-8 list-disc">
+                <li>
+                  Silver tins contain 50g loose leaf tea (these tins are perfect
+                  for refilling)
+                </li>
+                <li>
+                  Kraft Packs contain 100g loose leaf tea (completely
+                  plastic-free, biodegradable, and compostable packaging)
+                </li>
+                <li>
+                  RedCycle packaging used for quantities larger than 250g loose
+                  leaf tea
+                </li>
+              </ul>
+              <p>
+                For further details on our packaging and commitment to the
+                environment, please <span>click here</span>
+              </p>
+            </div>
+          </details>
+        </div>
+      </div>
+    </section>
+
+    <!-- All Blends -->
+    <section>
+      <div class="px-4 py-10">
+        <div class="space-y-4">
+          <h3 class="text-2xl font-bold text-gray-800">
+            Explore More Tea Blends
+          </h3>
+          <div class="group">
+            <a
+              href="#"
+              class="inline-flex items-center gap-2 text-amber-600 hover:text-amber-700 uppercase text-sm font-semibold tracking-wide"
+            >
+              view all blends
+              <i
+                class="ri-arrow-right-line group-hover:translate-x-1 transition-transform duration-300"
+              ></i>
+            </a>
+          </div>
+        </div>
+
+        <!-- Blends -->
+        <div class="pb-4">
+          <div
+            class="grid grid-cols-1 space-y-10 gap-5 md:grid-cols-2 lg:grid-cols-4"
+          >
+            <!-- Item 1 -->
+            <div class="inline-block w-full shrink-0">
+              <div class="group overflow-hidden rounded-xl shadow-md relative">
+                <div class="relative">
+                  <!-- Image -->
+                  <img
+                    class="w-full transition-all duration-500 ease-out transform group-hover:scale-110 group-hover:opacity-0 group-hover:-translate-y-4"
+                    src="assets/bedtime.webp"
+                    alt=""
+                  />
+
+                  <!-- Image Hover -->
+                  <img
+                    class="w-full absolute top-0 left-0 transition-all duration-500 ease-out transform opacity-0 scale-90 group-hover:opacity-100 group-hover:scale-100 group-hover:translate-y-0"
+                    src="assets/Bedtime (1).webp"
+                    alt=""
+                  />
+
+                  <!-- Overlay -->
+                  <div
+                    class="absolute inset-0 bg-linear-to-t from-black/40 via-transparent to-transparent opacity-0 transition-opacity duration-500 group-hover:opacity-100"
+                  ></div>
+
+                  <!-- Quick View Button -->
+                  <a
+                    href="bedtime.html"
+                    class="absolute bottom-0 left-0 right-0 z-30 opacity-0 transform translate-y-10 transition-all duration-700 ease-out group-hover:opacity-100 group-hover:translate-y-0"
+                  >
+                    <div class="px-4 pb-4">
+                      <span
+                        class="w-full bg-linear-to-r from-amber-100 to-amber-50 text-gray-800 uppercase text-sm font-bold py-4 px-8 rounded-full shadow-xl hover:shadow-2xl hover:scale-105 hover:tracking-wider transition-all duration-300 ease-out border border-amber-200 group/btn relative overflow-hidden flex items-center justify-center"
+                      >
+                        <span class="relative z-10 flex items-center gap-2">
+                          <span
+                            class="transition-all duration-500 group-hover/btn:tracking-wider"
+                            >Quick View</span
+                          >
+                        </span>
+                        <div
+                          class="absolute inset-0 bg-linear-to-r from-amber-200 to-amber-100 transform -translate-x-full group-hover/btn:translate-x-0 transition-transform duration-700"
+                        ></div>
+                        <!-- Border -->
+                        <div
+                          class="absolute inset-0 rounded-full border-2 border-transparent group-hover/btn:border-amber-300 transition-all duration-300"
+                        ></div>
+                      </span>
+                    </div>
+                  </a>
+                </div>
+              </div>
+
+              <div class="mt-4">
+                <a
+                  href="#"
+                  class="text-lg font-bold text-gray-800 relative group cursor-pointer inline-block pb-1"
+                >
+                  Bedtime Bouquet Loose Leaf
+                  <!-- Double Underline -->
+                  <span
+                    class="absolute bottom-0 left-0 w-full h-0.5 bg-amber-200/50 transform scale-x-0 group-hover:scale-x-100 transition-transform duration-500 ease-out"
+                  ></span>
+                  <span
+                    class="absolute bottom-0 left-0 w-0 h-0.5 bg-amber-500 group-hover:w-full transition-all duration-500 ease-out delay-100"
+                  ></span>
+                </a>
+                <p
+                  class="font-sans text-gray-600 mt-1 transition-colors duration-500"
+                >
+                  From $25.00
+                </p>
+              </div>
+            </div>
+
+            <!-- Item 2 -->
+            <div class="inline-block w-full shrink-0">
+              <div class="group overflow-hidden rounded-xl shadow-md relative">
+                <div class="relative">
+                  <!-- Image -->
+                  <img
+                    class="w-full transition-all duration-500 ease-out transform group-hover:scale-110 group-hover:opacity-0 group-hover:-translate-y-4"
+                    src="assets/billy.webp"
+                    alt=""
+                  />
+
+                  <!-- Image Hover -->
+                  <img
+                    class="w-full absolute top-0 left-0 transition-all duration-500 ease-out transform opacity-0 scale-90 group-hover:opacity-100 group-hover:scale-100 group-hover:translate-y-0"
+                    src="assets/Billy (1).webp"
+                    alt=""
+                  />
+
+                  <!-- Overlay -->
+                  <div
+                    class="absolute inset-0 bg-linear-to-t from-black/40 via-transparent to-transparent opacity-0 transition-opacity duration-500 group-hover:opacity-100"
+                  ></div>
+
+                  <!-- Quick View Button -->
+                  <a
+                    href="billy.html"
+                    class="absolute bottom-0 left-0 right-0 z-30 opacity-0 transform translate-y-10 transition-all duration-700 ease-out group-hover:opacity-100 group-hover:translate-y-0"
+                  >
+                    <div class="px-4 pb-4">
+                      <span
+                        class="w-full bg-linear-to-r from-amber-100 to-amber-50 text-gray-800 uppercase text-sm font-bold py-4 px-8 rounded-full shadow-xl hover:shadow-2xl hover:scale-105 hover:tracking-wider transition-all duration-300 ease-out border border-amber-200 group/btn relative overflow-hidden flex items-center justify-center"
+                      >
+                        <span class="relative z-10 flex items-center gap-2">
+                          <span
+                            class="transition-all duration-500 group-hover/btn:tracking-wider"
+                            >Quick View</span
+                          >
+                        </span>
+                        <div
+                          class="absolute inset-0 bg-linear-to-r from-amber-200 to-amber-100 transform -translate-x-full group-hover/btn:translate-x-0 transition-transform duration-700"
+                        ></div>
+                        <!-- Border -->
+                        <div
+                          class="absolute inset-0 rounded-full border-2 border-transparent group-hover/btn:border-amber-300 transition-all duration-300"
+                        ></div>
+                      </span>
+                    </div>
+                  </a>
+                </div>
+              </div>
+
+              <div class="mt-4">
+                <a
+                  href="#"
+                  class="text-lg font-bold text-gray-800 relative group cursor-pointer inline-block pb-1"
+                >
+                  Bendigo Billy Loose Leaf
+                  <!-- Double Underline -->
+                  <span
+                    class="absolute bottom-0 left-0 w-full h-0.5 bg-amber-200/50 transform scale-x-0 group-hover:scale-x-100 transition-transform duration-500 ease-out"
+                  ></span>
+                  <span
+                    class="absolute bottom-0 left-0 w-0 h-0.5 bg-amber-500 group-hover:w-full transition-all duration-500 ease-out delay-100"
+                  ></span>
+                </a>
+                <p
+                  class="font-sans text-gray-600 mt-1 transition-colors duration-500"
+                >
+                  From $25.00
+                </p>
+              </div>
+            </div>
+
+            <!-- Item 4 -->
+            <div class="inline-block w-full shrink-0">
+              <div class="group overflow-hidden rounded-xl shadow-md relative">
+                <div class="relative">
+                  <!-- Image -->
+                  <img
+                    class="w-full transition-all duration-500 ease-out transform group-hover:scale-110 group-hover:opacity-0 group-hover:-translate-y-4"
+                    src="assets/awakenings.webp"
+                    alt=""
+                  />
+
+                  <!-- Image Hover -->
+                  <img
+                    class="w-full absolute top-0 left-0 transition-all duration-500 ease-out transform opacity-0 scale-90 group-hover:opacity-100 group-hover:scale-100 group-hover:translate-y-0"
+                    src="assets/Awakenings (1).webp"
+                    alt=""
+                  />
+
+                  <!-- Overlay -->
+                  <div
+                    class="absolute inset-0 bg-linear-to-t from-black/40 via-transparent to-transparent opacity-0 transition-opacity duration-500 group-hover:opacity-100"
+                  ></div>
+
+                  <!-- Quick View Button -->
+                  <a
+                    href="#"
+                    class="absolute bottom-0 left-0 right-0 z-30 opacity-0 transform translate-y-10 transition-all duration-700 ease-out group-hover:opacity-100 group-hover:translate-y-0"
+                  >
+                    <div class="px-4 pb-4">
+                      <span
+                        class="w-full bg-linear-to-r from-amber-100 to-amber-50 text-gray-800 uppercase text-sm font-bold py-4 px-8 rounded-full shadow-xl hover:shadow-2xl hover:scale-105 hover:tracking-wider transition-all duration-300 ease-out border border-amber-200 group/btn relative overflow-hidden flex items-center justify-center"
+                      >
+                        <span class="relative z-10 flex items-center gap-2">
+                          <span
+                            class="transition-all duration-500 group-hover/btn:tracking-wider"
+                            >Quick View</span
+                          >
+                        </span>
+                        <div
+                          class="absolute inset-0 bg-linear-to-r from-amber-200 to-amber-100 transform -translate-x-full group-hover/btn:translate-x-0 transition-transform duration-700"
+                        ></div>
+                        <!-- Border -->
+                        <div
+                          class="absolute inset-0 rounded-full border-2 border-transparent group-hover/btn:border-amber-300 transition-all duration-300"
+                        ></div>
+                      </span>
+                    </div>
+                  </a>
+                </div>
+              </div>
+
+              <div class="mt-4">
+                <a
+                  href="#"
+                  class="text-lg font-bold text-gray-800 relative group cursor-pointer inline-block pb-1"
+                >
+                  Bendigo Awakenings Loose Leaf
+                  <!-- Double Underline -->
+                  <span
+                    class="absolute bottom-0 left-0 w-full h-0.5 bg-amber-200/50 transform scale-x-0 group-hover:scale-x-100 transition-transform duration-500 ease-out"
+                  ></span>
+                  <span
+                    class="absolute bottom-0 left-0 w-0 h-0.5 bg-amber-500 group-hover:w-full transition-all duration-500 ease-out delay-100"
+                  ></span>
+                </a>
+                <p
+                  class="font-sans text-gray-600 mt-1 transition-colors duration-500"
+                >
+                  From $25.00
+                </p>
+              </div>
+            </div>
+
+            <!-- Item 5 -->
+            <div class="inline-block w-full shrink-0">
+              <div class="group overflow-hidden rounded-xl shadow-md relative">
+                <div class="relative">
+                  <!-- Image -->
+                  <img
+                    class="w-full transition-all duration-500 ease-out transform group-hover:scale-110 group-hover:opacity-0 group-hover:-translate-y-4"
+                    src="assets/Tallula_807a7907-0acd-4a49-ac2b-9fc9529538c9.webp"
+                    alt=""
+                  />
+
+                  <!-- Image Hover -->
+                  <img
+                    class="w-full absolute top-0 left-0 transition-all duration-500 ease-out transform opacity-0 scale-90 group-hover:opacity-100 group-hover:scale-100 group-hover:translate-y-0"
+                    src="assets/tallula.webp"
+                    alt=""
+                  />
+
+                  <!-- Overlay -->
+                  <div
+                    class="absolute inset-0 bg-linear-to-t from-black/40 via-transparent to-transparent opacity-0 transition-opacity duration-500 group-hover:opacity-100"
+                  ></div>
+
+                  <!-- Quick View Button -->
+                  <a
+                    href="#"
+                    class="absolute bottom-0 left-0 right-0 z-30 opacity-0 transform translate-y-10 transition-all duration-700 ease-out group-hover:opacity-100 group-hover:translate-y-0"
+                  >
+                    <div class="px-4 pb-4">
+                      <span
+                        class="w-full bg-linear-to-r from-amber-100 to-amber-50 text-gray-800 uppercase text-sm font-bold py-4 px-8 rounded-full shadow-xl hover:shadow-2xl hover:scale-105 hover:tracking-wider transition-all duration-300 ease-out border border-amber-200 group/btn relative overflow-hidden flex items-center justify-center"
+                      >
+                        <span class="relative z-10 flex items-center gap-2">
+                          <span
+                            class="transition-all duration-500 group-hover/btn:tracking-wider"
+                            >Quick View</span
+                          >
+                        </span>
+                        <div
+                          class="absolute inset-0 bg-linear-to-r from-amber-200 to-amber-100 transform -translate-x-full group-hover/btn:translate-x-0 transition-transform duration-700"
+                        ></div>
+                        <!-- Border -->
+                        <div
+                          class="absolute inset-0 rounded-full border-2 border-transparent group-hover/btn:border-amber-300 transition-all duration-300"
+                        ></div>
+                      </span>
+                    </div>
+                  </a>
+                </div>
+              </div>
+
+              <div class="mt-4">
+                <a
+                  href="#"
+                  class="text-lg font-bold text-gray-800 relative group cursor-pointer inline-block pb-1"
+                >
+                  Tallula Loose Leaf
+                  <!-- Double Underline -->
+                  <span
+                    class="absolute bottom-0 left-0 w-full h-0.5 bg-amber-200/50 transform scale-x-0 group-hover:scale-x-100 transition-transform duration-500 ease-out"
+                  ></span>
+                  <span
+                    class="absolute bottom-0 left-0 w-0 h-0.5 bg-amber-500 group-hover:w-full transition-all duration-500 ease-out delay-100"
+                  ></span>
+                </a>
+                <p
+                  class="font-sans text-gray-600 mt-1 transition-colors duration-500"
+                >
+                  From $25.00
+                </p>
+              </div>
+            </div>
+
+            <!-- Item 6 -->
+            <div class="inline-block w-full shrink-0">
+              <div class="group overflow-hidden rounded-xl shadow-md relative">
+                <div class="relative">
+                  <!-- Image -->
+                  <img
+                    class="w-full transition-all duration-500 ease-out transform group-hover:scale-110 group-hover:opacity-0 group-hover:-translate-y-4"
+                    src="assets/sassy_4f18c4c4-fe70-4f3a-8e94-8443314d4603.webp"
+                    alt=""
+                  />
+
+                  <!-- Image Hover -->
+                  <img
+                    class="w-full absolute top-0 left-0 transition-all duration-500 ease-out transform opacity-0 scale-90 group-hover:opacity-100 group-hover:scale-100 group-hover:translate-y-0"
+                    src="assets/sassy (1).webp"
+                    alt=""
+                  />
+
+                  <!-- Overlay -->
+                  <div
+                    class="absolute inset-0 bg-linear-to-t from-black/40 via-transparent to-transparent opacity-0 transition-opacity duration-500 group-hover:opacity-100"
+                  ></div>
+
+                  <!-- Quick View Button -->
+                  <a
+                    href="#"
+                    class="absolute bottom-0 left-0 right-0 z-30 opacity-0 transform translate-y-10 transition-all duration-700 ease-out group-hover:opacity-100 group-hover:translate-y-0"
+                  >
+                    <div class="px-4 pb-4">
+                      <span
+                        class="w-full bg-linear-to-r from-amber-100 to-amber-50 text-gray-800 uppercase text-sm font-bold py-4 px-8 rounded-full shadow-xl hover:shadow-2xl hover:scale-105 hover:tracking-wider transition-all duration-300 ease-out border border-amber-200 group/btn relative overflow-hidden flex items-center justify-center"
+                      >
+                        <span class="relative z-10 flex items-center gap-2">
+                          <span
+                            class="transition-all duration-500 group-hover/btn:tracking-wider"
+                            >Quick View</span
+                          >
+                        </span>
+                        <div
+                          class="absolute inset-0 bg-linear-to-r from-amber-200 to-amber-100 transform -translate-x-full group-hover/btn:translate-x-0 transition-transform duration-700"
+                        ></div>
+                        <!-- Border -->
+                        <div
+                          class="absolute inset-0 rounded-full border-2 border-transparent group-hover/btn:border-amber-300 transition-all duration-300"
+                        ></div>
+                      </span>
+                    </div>
+                  </a>
+                </div>
+              </div>
+
+              <div class="mt-4">
+                <a
+                  href="#"
+                  class="text-lg font-bold text-gray-800 relative group cursor-pointer inline-block pb-1"
+                >
+                  Sassy Loose Leaf
+                  <!-- Double Underline -->
+                  <span
+                    class="absolute bottom-0 left-0 w-full h-0.5 bg-amber-200/50 transform scale-x-0 group-hover:scale-x-100 transition-transform duration-500 ease-out"
+                  ></span>
+                  <span
+                    class="absolute bottom-0 left-0 w-0 h-0.5 bg-amber-500 group-hover:w-full transition-all duration-500 ease-out delay-100"
+                  ></span>
+                </a>
+                <p
+                  class="font-sans text-gray-600 mt-1 transition-colors duration-500"
+                >
+                  From $25.00
+                </p>
+              </div>
+            </div>
+
+            <!-- Item 7 -->
+            <div class="inline-block w-full shrink-0">
+              <div class="group overflow-hidden rounded-xl shadow-md relative">
+                <div class="relative">
+                  <!-- Image -->
+                  <img
+                    class="w-full transition-all duration-500 ease-out transform group-hover:scale-110 group-hover:opacity-0 group-hover:-translate-y-4"
+                    src="assets/Parisian.webp"
+                    alt=""
+                  />
+
+                  <!-- Image Hover -->
+                  <img
+                    class="w-full absolute top-0 left-0 transition-all duration-500 ease-out transform opacity-0 scale-90 group-hover:opacity-100 group-hover:scale-100 group-hover:translate-y-0"
+                    src="assets/Parisian (1).webp"
+                    alt=""
+                  />
+
+                  <!-- Overlay -->
+                  <div
+                    class="absolute inset-0 bg-linear-to-t from-black/40 via-transparent to-transparent opacity-0 transition-opacity duration-500 group-hover:opacity-100"
+                  ></div>
+
+                  <!-- Quick View Button -->
+                  <a
+                    href="#"
+                    class="absolute bottom-0 left-0 right-0 z-30 opacity-0 transform translate-y-10 transition-all duration-700 ease-out group-hover:opacity-100 group-hover:translate-y-0"
+                  >
+                    <div class="px-4 pb-4">
+                      <span
+                        class="w-full bg-linear-to-r from-amber-100 to-amber-50 text-gray-800 uppercase text-sm font-bold py-4 px-8 rounded-full shadow-xl hover:shadow-2xl hover:scale-105 hover:tracking-wider transition-all duration-300 ease-out border border-amber-200 group/btn relative overflow-hidden flex items-center justify-center"
+                      >
+                        <span class="relative z-10 flex items-center gap-2">
+                          <span
+                            class="transition-all duration-500 group-hover/btn:tracking-wider"
+                            >Quick View</span
+                          >
+                        </span>
+                        <div
+                          class="absolute inset-0 bg-linear-to-r from-amber-200 to-amber-100 transform -translate-x-full group-hover/btn:translate-x-0 transition-transform duration-700"
+                        ></div>
+                        <!-- Border -->
+                        <div
+                          class="absolute inset-0 rounded-full border-2 border-transparent group-hover/btn:border-amber-300 transition-all duration-300"
+                        ></div>
+                      </span>
+                    </div>
+                  </a>
+                </div>
+              </div>
+
+              <div class="mt-4">
+                <a
+                  href="#"
+                  class="text-lg font-bold text-gray-800 relative group cursor-pointer inline-block pb-1"
+                >
+                  Parisian Loose Leaf
+                  <!-- Double Underline -->
+                  <span
+                    class="absolute bottom-0 left-0 w-full h-0.5 bg-amber-200/50 transform scale-x-0 group-hover:scale-x-100 transition-transform duration-500 ease-out"
+                  ></span>
+                  <span
+                    class="absolute bottom-0 left-0 w-0 h-0.5 bg-amber-500 group-hover:w-full transition-all duration-500 ease-out delay-100"
+                  ></span>
+                </a>
+                <p
+                  class="font-sans text-gray-600 mt-1 transition-colors duration-500"
+                >
+                  From $25.00
+                </p>
+              </div>
+            </div>
+
+            <!-- Item 8 -->
+            <div class="inline-block w-full shrink-0">
+              <div class="group overflow-hidden rounded-xl shadow-md relative">
+                <div class="relative">
+                  <!-- Image -->
+                  <img
+                    class="w-full transition-all duration-500 ease-out transform group-hover:scale-110 group-hover:opacity-0 group-hover:-translate-y-4"
+                    src="assets/minted.webp"
+                    alt=""
+                  />
+
+                  <!-- Image Hover -->
+                  <img
+                    class="w-full absolute top-0 left-0 transition-all duration-500 ease-out transform opacity-0 scale-90 group-hover:opacity-100 group-hover:scale-100 group-hover:translate-y-0"
+                    src="assets/Minted-in-Bendigo-70g-Looseleaf-Silver-Tin.webp"
+                    alt=""
+                  />
+
+                  <!-- Overlay -->
+                  <div
+                    class="absolute inset-0 bg-linear-to-t from-black/40 via-transparent to-transparent opacity-0 transition-opacity duration-500 group-hover:opacity-100"
+                  ></div>
+
+                  <!-- Quick View Button -->
+                  <a
+                    href="#"
+                    class="absolute bottom-0 left-0 right-0 z-30 opacity-0 transform translate-y-10 transition-all duration-700 ease-out group-hover:opacity-100 group-hover:translate-y-0"
+                  >
+                    <div class="px-4 pb-4">
+                      <span
+                        class="w-full bg-linear-to-r from-amber-100 to-amber-50 text-gray-800 uppercase text-sm font-bold py-4 px-8 rounded-full shadow-xl hover:shadow-2xl hover:scale-105 hover:tracking-wider transition-all duration-300 ease-out border border-amber-200 group/btn relative overflow-hidden flex items-center justify-center"
+                      >
+                        <span class="relative z-10 flex items-center gap-2">
+                          <span
+                            class="transition-all duration-500 group-hover/btn:tracking-wider"
+                            >Quick View</span
+                          >
+                        </span>
+                        <div
+                          class="absolute inset-0 bg-linear-to-r from-amber-200 to-amber-100 transform -translate-x-full group-hover/btn:translate-x-0 transition-transform duration-700"
+                        ></div>
+                        <!-- Border -->
+                        <div
+                          class="absolute inset-0 rounded-full border-2 border-transparent group-hover/btn:border-amber-300 transition-all duration-300"
+                        ></div>
+                      </span>
+                    </div>
+                  </a>
+                </div>
+              </div>
+
+              <div class="mt-4">
+                <a
+                  href="#"
+                  class="text-lg font-bold text-gray-800 relative group cursor-pointer inline-block pb-1"
+                >
+                  Minted In Bendigo Loose Leaf
+                  <!-- Double Underline -->
+                  <span
+                    class="absolute bottom-0 left-0 w-full h-0.5 bg-amber-200/50 transform scale-x-0 group-hover:scale-x-100 transition-transform duration-500 ease-out"
+                  ></span>
+                  <span
+                    class="absolute bottom-0 left-0 w-0 h-0.5 bg-amber-500 group-hover:w-full transition-all duration-500 ease-out delay-100"
+                  ></span>
+                </a>
+                <p
+                  class="font-sans text-gray-600 mt-1 transition-colors duration-500"
+                >
+                  From $25.00
+                </p>
+              </div>
+            </div>
+
+            <!-- Item 9 -->
+            <div class="inline-block w-full shrink-0">
+              <div class="group overflow-hidden rounded-xl shadow-md relative">
+                <div class="relative">
+                  <!-- Image -->
+                  <img
+                    class="w-full transition-all duration-500 ease-out transform group-hover:scale-110 group-hover:opacity-0 group-hover:-translate-y-4"
+                    src="assets/sencha.webp"
+                    alt=""
+                  />
+
+                  <!-- Image Hover -->
+                  <img
+                    class="w-full absolute top-0 left-0 transition-all duration-500 ease-out transform opacity-0 scale-90 group-hover:opacity-100 group-hover:scale-100 group-hover:translate-y-0"
+                    src="assets/Sencha-Sational-70g-Looseleaf-Silver-Tin.webp"
+                    alt=""
+                  />
+
+                  <!-- Overlay -->
+                  <div
+                    class="absolute inset-0 bg-linear-to-t from-black/40 via-transparent to-transparent opacity-0 transition-opacity duration-500 group-hover:opacity-100"
+                  ></div>
+
+                  <!-- Quick View Button -->
+                  <a
+                    href="#"
+                    class="absolute bottom-0 left-0 right-0 z-30 opacity-0 transform translate-y-10 transition-all duration-700 ease-out group-hover:opacity-100 group-hover:translate-y-0"
+                  >
+                    <div class="px-4 pb-4">
+                      <span
+                        class="w-full bg-linear-to-r from-amber-100 to-amber-50 text-gray-800 uppercase text-sm font-bold py-4 px-8 rounded-full shadow-xl hover:shadow-2xl hover:scale-105 hover:tracking-wider transition-all duration-300 ease-out border border-amber-200 group/btn relative overflow-hidden flex items-center justify-center"
+                      >
+                        <span class="relative z-10 flex items-center gap-2">
+                          <span
+                            class="transition-all duration-500 group-hover/btn:tracking-wider"
+                            >Quick View</span
+                          >
+                        </span>
+                        <div
+                          class="absolute inset-0 bg-linear-to-r from-amber-200 to-amber-100 transform -translate-x-full group-hover/btn:translate-x-0 transition-transform duration-700"
+                        ></div>
+                        <!-- Border -->
+                        <div
+                          class="absolute inset-0 rounded-full border-2 border-transparent group-hover/btn:border-amber-300 transition-all duration-300"
+                        ></div>
+                      </span>
+                    </div>
+                  </a>
+                </div>
+              </div>
+
+              <div class="mt-4">
+                <a
+                  href="#"
+                  class="text-lg font-bold text-gray-800 relative group cursor-pointer inline-block pb-1"
+                >
+                  Sencha Sational Loose
+                  <!-- Double Underline -->
+                  <span
+                    class="absolute bottom-0 left-0 w-full h-0.5 bg-amber-200/50 transform scale-x-0 group-hover:scale-x-100 transition-transform duration-500 ease-out"
+                  ></span>
+                  <span
+                    class="absolute bottom-0 left-0 w-0 h-0.5 bg-amber-500 group-hover:w-full transition-all duration-500 ease-out delay-100"
+                  ></span>
+                </a>
+                <p
+                  class="font-sans text-gray-600 mt-1 transition-colors duration-500"
+                >
+                  From $25.00
+                </p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Why Choose Us -->
+    <section>
+      <div class="px-4 pt-16">
+        <div
+          class="grid grid-cols-2 md:flex md:justify-between gap-6 max-w-4xl mx-auto"
+        >
+          <!-- Item 1 -->
+          <div class="text-center p-6 rounded-xl">
+            <div
+              class="inline-flex items-center justify-center w-14 h-14 bg-amber-500 rounded-2xl mb-4 hover:scale-110 hover:rotate-12 transition-all duration-500"
+            >
+              <i class="ri-heart-fill text-xl text-amber-100"></i>
+            </div>
+            <h3 class="font-bold text-gray-800 mb-2">Organic Artisan Tea</h3>
+            <p class="font-sans text-sm text-gray-600">
+              Handcrafted Natural Blends
+            </p>
+          </div>
+
+          <!-- Item 2 -->
+          <div class="text-center p-6 rounded-xl">
+            <div
+              class="inline-flex items-center justify-center w-14 h-14 bg-amber-500 rounded-2xl mb-4 hover:scale-110 hover:rotate-12 transition-all duration-500"
+            >
+              <i class="ri-award-fill text-xl text-amber-100"></i>
+            </div>
+            <h3 class="font-bold text-gray-800 mb-2">Premium Quality</h3>
+            <p class="font-sans text-sm text-gray-600">Award Winning Blends</p>
+          </div>
+
+          <!-- Item 3 -->
+          <div class="text-center p-6 rounded-xl">
+            <div
+              class="inline-flex items-center justify-center w-14 h-14 bg-amber-500 rounded-2xl mb-4 hover:scale-110 hover:rotate-12 transition-all duration-500"
+            >
+              <i class="ri-earth-line text-xl text-amber-100"></i>
+            </div>
+            <h3 class="font-bold text-gray-800 mb-2">Sustainable Packaging</h3>
+            <p class="font-sans text-sm text-gray-600">
+              Eco Friendly Materials
+            </p>
+          </div>
+
+          <!-- Item 4 -->
+          <div class="text-center p-6 rounded-xl">
+            <div
+              class="inline-flex items-center justify-center w-14 h-14 bg-amber-500 rounded-2xl mb-4 hover:scale-110 hover:rotate-12 transition-all duration-500"
+            >
+              <i class="ri-flower-line text-xl text-amber-100"></i>
+            </div>
+            <h3 class="font-bold text-gray-800 mb-2">Female Founded</h3>
+            <p class="font-sans text-sm text-gray-600">Women-Led Business</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-linear-to-b from-amber-50 to-white pt-12 pb-8 px-4 mt-10">
+      <div class="max-w-6xl mx-auto">
+        <div class="text-center mb-12">
+          <div
+            class="inline-flex flex-col items-center justify-center gap-6 group cursor-pointer"
+          >
+            <!-- Logo -->
+            <div
+              class="relative group-hover:scale-105 transition-transform duration-500"
+            >
+              <div
+                class="w-32 h-32 bg-linear-to-br from-amber-50 to-amber-100/30 rounded-full flex items-center justify-center p-4 border-2 border-amber-200"
+              >
+                <img
+                  src="assets/Tea_Associates_Logo-02_220x.svg"
+                  alt="Artisan Tea Logo"
+                  class="max-w-full h-auto"
+                />
+              </div>
+              <div
+                class="absolute -inset-2 border border-amber-300/30 rounded-full animate-pulse"
+              ></div>
+            </div>
+
+            <!-- Text -->
+            <div class="space-y-2">
+              <h2
+                class="text-4xl md:text-5xl font-federo text-amber-900 group-hover:tracking-wider transition-all duration-500"
+              >
+                Artisan <span class="text-amber-600">Tea</span>
+              </h2>
+            </div>
+          </div>
+        </div>
+
+        <!-- Divider -->
+        <div class="relative my-8">
+          <div
+            class="h-px bg-linear-to-r from-transparent via-amber-300 to-transparent"
+          ></div>
+        </div>
+
+        <div class="md:flex">
+          <!-- Email -->
+          <div>
+            <h3 id="contact" class="font-bold text-2xl text-gray-800 mb-4">
+              Join our community
+            </h3>
+            <p class="font-sans">Receive 10% off your first order.</p>
+            <!-- Form -->
+            <div class="space-y-3">
+              <div class="max-w-md py-4">
+                <form class="flex flex-col gap-3">
+                  <div class="flex-1">
+                    <input
+                      type="email"
+                      placeholder="E-mail"
+                      class="w-full px-4 py-3 rounded-xl border border-amber-300 focus:outline-none focus:ring-2 focus:ring-amber-500 focus:border-transparent transition-all duration-300"
+                    />
+                  </div>
+                  <span
+                    class="w-full bg-linear-to-r from-amber-100 to-amber-50 text-gray-800 text-sm font-bold py-4 px-30 rounded-2xl hover:scale-105 hover:tracking-wider transition-all duration-300 ease-out border border-amber-200 group/btn relative overflow-hidden flex items-center justify-center"
+                  >
+                    <span class="relative z-10 flex items-center gap-2">
+                      <span
+                        class="transition-all duration-500 group-hover/btn:tracking-wider"
+                        >Join</span
+                      >
+                    </span>
+                    <div
+                      class="absolute inset-0 bg-linear-to-r from-amber-200 to-amber-100 transform -translate-x-full group-hover/btn:translate-x-0 transition-transform duration-700"
+                    ></div>
+                    <!-- Border -->
+                    <div
+                      class="absolute inset-0 rounded-2xl border-2 border-transparent group-hover/btn:border-amber-300 transition-all duration-300"
+                    ></div>
+                  </span>
+                </form>
+              </div>
+            </div>
+          </div>
+
+          <!-- Contact -->
+          <div class="pt-8 md:pt-0 md:ml-10">
+            <h4 class="font-bold text-gray-800 mb-4">Contact</h4>
+            <div class="space-y-3 font-sans">
+              <p>
+                <a
+                  href="#"
+                  class="text-gray-600 hover:text-black relative group transition-all duration-300 cursor-pointer"
+                >
+                  <i class="ri-phone-line mr-2"></i>0478 293 617
+                  <!-- Double Underline -->
+                  <span
+                    class="absolute bottom-0 left-0 w-full h-0.5 bg-amber-200/50 transform scale-x-0 group-hover:scale-x-100 transition-transform duration-500 ease-out"
+                  ></span>
+                  <span
+                    class="absolute bottom-0 left-0 w-0 h-0.5 bg-amber-500 group-hover:w-full transition-all duration-500 ease-out delay-100"
+                  ></span>
+                </a>
+              </p>
+              <p>
+                <a
+                  href="#"
+                  class="text-gray-600 hover:text-black relative group transition-all duration-300 cursor-pointer"
+                >
+                  <i class="ri-mail-line mr-2"></i>hello@teaassociates.com.au
+                  <!-- Double Underline -->
+                  <span
+                    class="absolute bottom-0 left-0 w-full h-0.5 bg-amber-200/50 transform scale-x-0 group-hover:scale-x-100 transition-transform duration-500 ease-out"
+                  ></span>
+                  <span
+                    class="absolute bottom-0 left-0 w-0 h-0.5 bg-amber-500 group-hover:w-full transition-all duration-500 ease-out delay-100"
+                  ></span>
+                </a>
+              </p>
+              <!-- Social Media -->
+              <div class="flex space-x-6">
+                <!-- Facebook -->
+                <a href="#" class="group/facebook relative">
+                  <div
+                    class="w-10 h-10 bg-amber-100 rounded-full flex items-center justify-center group-hover/facebook:bg-linear-to-br group-hover/facebook:from-blue-400 group-hover/facebook:to-blue-600 transition-all duration-500 ease-out shadow-sm group-hover/facebook:shadow-lg group-hover/facebook:-translate-y-1"
+                  >
+                    <i
+                      class="ri-facebook-fill text-lg text-gray-700 group-hover/facebook:text-white transition-all duration-500 group-hover/facebook:scale-110"
+                    ></i>
+                  </div>
+                </a>
+
+                <!-- Instagram -->
+                <a href="#" class="group/instagram relative">
+                  <div
+                    class="w-10 h-10 bg-amber-100 rounded-full flex items-center justify-center group-hover/instagram:bg-linear-to-br group-hover/instagram:from-pink-500 group-hover/instagram:via-red-400 group-hover/instagram:to-yellow-400 transition-all duration-500 ease-out shadow-sm group-hover/instagram:shadow-lg group-hover/instagram:-translate-y-1"
+                  >
+                    <i
+                      class="ri-instagram-line text-lg text-gray-700 group-hover/instagram:text-white transition-all duration-500 group-hover/instagram:scale-110"
+                    ></i>
+                  </div>
+                </a>
+              </div>
+            </div>
+          </div>
+
+          <!-- Desktop Grid -->
+          <div class="hidden lg:grid lg:grid-cols-3 gap-8 ml-20">
+            <!-- Shop Column -->
+            <div>
+              <h4 class="font-bold text-gray-800 mb-4">Shop</h4>
+              <ul class="space-y-2 font-sans">
+                <li>
+                  <a
+                    href="#"
+                    class="text-gray-600 hover:text-amber-600 transition-colors duration-300"
+                    >Artisan Tea</a
+                  >
+                </li>
+                <li>
+                  <a
+                    href="#"
+                    class="text-gray-600 hover:text-amber-600 transition-colors duration-300"
+                    >Accessories</a
+                  >
+                </li>
+                <li>
+                  <a
+                    href="#"
+                    class="text-gray-600 hover:text-amber-600 transition-colors duration-300"
+                    >Gifts</a
+                  >
+                </li>
+                <li>
+                  <a
+                    href="#"
+                    class="text-gray-600 hover:text-amber-600 transition-colors duration-300"
+                    >Subscription</a
+                  >
+                </li>
+              </ul>
+            </div>
+
+            <!-- Navigation Column -->
+            <div>
+              <h4 class="font-bold text-gray-800 mb-4">Navigation</h4>
+              <ul class="space-y-2 font-sans">
+                <li>
+                  <a
+                    href="#"
+                    class="text-gray-600 hover:text-amber-600 transition-colors duration-300"
+                    >Our Story</a
+                  >
+                </li>
+                <li>
+                  <a
+                    href="#"
+                    class="text-gray-600 hover:text-amber-600 transition-colors duration-300"
+                    >Our Values</a
+                  >
+                </li>
+                <li>
+                  <a
+                    href="#"
+                    class="text-gray-600 hover:text-amber-600 transition-colors duration-300"
+                    >Inspiration</a
+                  >
+                </li>
+                <li>
+                  <a
+                    href="#"
+                    class="text-gray-600 hover:text-amber-600 transition-colors duration-300"
+                    >Stockists & Markets</a
+                  >
+                </li>
+              </ul>
+            </div>
+
+            <!-- Important Links Column -->
+            <div>
+              <h4 class="font-bold text-gray-800 mb-4">Important Links</h4>
+              <ul class="space-y-2 font-sans">
+                <li>
+                  <a
+                    href="#"
+                    class="text-gray-600 hover:text-amber-600 transition-colors duration-300"
+                    >Shipping, Refund & Returns</a
+                  >
+                </li>
+                <li>
+                  <a
+                    href="#"
+                    class="text-gray-600 hover:text-amber-600 transition-colors duration-300"
+                    >Terms & Conditions</a
+                  >
+                </li>
+                <li>
+                  <a
+                    href="#"
+                    class="text-gray-600 hover:text-amber-600 transition-colors duration-300"
+                    >Privacy Policy</a
+                  >
+                </li>
+              </ul>
+            </div>
+          </div>
+        </div>
+
+        <!-- Divider -->
+        <div class="relative my-8">
+          <div
+            class="h-px bg-linear-to-r from-transparent via-amber-300 to-transparent lg:hidden"
+          ></div>
+        </div>
+
+        <!-- Mobile Accordion -->
+        <div class="lg:hidden space-y-4">
+          <!-- Shop Accordion -->
+          <details
+            class="group bg-white rounded-xl border border-amber-200 overflow-hidden"
+          >
+            <summary
+              class="list-none p-4 cursor-pointer flex justify-between items-center hover:bg-amber-50"
+            >
+              <h6 class="font-bold text-gray-800">Shop</h6>
+              <i
+                class="ri-arrow-down-wide-line group-open:rotate-180 transition-transform duration-300 text-amber-600"
+              ></i>
+            </summary>
+            <div class="px-4 pt-6 pb-4 -mt-2">
+              <ul class="space-y-2 font-sans">
+                <li>
+                  <a
+                    href="#"
+                    class="text-gray-600 hover:text-amber-600 transition-colors duration-300 block py-1"
+                    >Artisan Tea</a
+                  >
+                </li>
+                <li>
+                  <a
+                    href="#"
+                    class="text-gray-600 hover:text-amber-600 transition-colors duration-300 block py-1"
+                    >Accessories</a
+                  >
+                </li>
+                <li>
+                  <a
+                    href="#"
+                    class="text-gray-600 hover:text-amber-600 transition-colors duration-300 block py-1"
+                    >Gifts</a
+                  >
+                </li>
+                <li>
+                  <a
+                    href="#"
+                    class="text-gray-600 hover:text-amber-600 transition-colors duration-300 block py-1"
+                    >Subscription</a
+                  >
+                </li>
+              </ul>
+            </div>
+          </details>
+
+          <!-- Navigation Accordion -->
+          <details
+            class="group bg-white rounded-xl border border-amber-200 overflow-hidden"
+          >
+            <summary
+              class="list-none p-4 cursor-pointer flex justify-between items-center hover:bg-amber-50"
+            >
+              <h6 class="font-bold text-gray-800">Navigation</h6>
+              <i
+                class="ri-arrow-down-wide-line group-open:rotate-180 transition-transform duration-300 text-amber-600"
+              ></i>
+            </summary>
+            <div class="px-4 pt-6 pb-4 -mt-2">
+              <ul class="space-y-2 font-sans">
+                <li>
+                  <a
+                    href="#"
+                    class="text-gray-600 hover:text-amber-600 transition-colors duration-300 block py-1"
+                    >Our Story</a
+                  >
+                </li>
+                <li>
+                  <a
+                    href="#"
+                    class="text-gray-600 hover:text-amber-600 transition-colors duration-300 block py-1"
+                    >Our Values</a
+                  >
+                </li>
+                <li>
+                  <a
+                    href="#"
+                    class="text-gray-600 hover:text-amber-600 transition-colors duration-300 block py-1"
+                    >Inspiration</a
+                  >
+                </li>
+                <li>
+                  <a
+                    href="#"
+                    class="text-gray-600 hover:text-amber-600 transition-colors duration-300 block py-1"
+                    >Stockists & Markets</a
+                  >
+                </li>
+              </ul>
+            </div>
+          </details>
+
+          <!-- Important Links Accordion -->
+          <details
+            class="group bg-white rounded-xl border border-amber-200 overflow-hidden"
+          >
+            <summary
+              class="list-none p-4 cursor-pointer flex justify-between items-center hover:bg-amber-50"
+            >
+              <h6 class="font-bold text-gray-800">Important Links</h6>
+              <i
+                class="ri-arrow-down-wide-line group-open:rotate-180 transition-transform duration-300 text-amber-600"
+              ></i>
+            </summary>
+            <div class="px-4 pt-6 pb-4 -mt-2">
+              <ul class="space-y-2 font-sans">
+                <li>
+                  <a
+                    href="#"
+                    class="text-gray-600 hover:text-amber-600 transition-colors duration-300 block py-1"
+                    >Shipping, Refund & Returns</a
+                  >
+                </li>
+                <li>
+                  <a
+                    href="#"
+                    class="text-gray-600 hover:text-amber-600 transition-colors duration-300 block py-1"
+                    >Terms & Conditions</a
+                  >
+                </li>
+                <li>
+                  <a
+                    href="#"
+                    class="text-gray-600 hover:text-amber-600 transition-colors duration-300 block py-1"
+                    >Privacy Policy</a
+                  >
+                </li>
+              </ul>
+            </div>
+          </details>
+        </div>
+
+        <!-- Divider -->
+        <div class="relative my-8">
+          <div
+            class="h-px bg-linear-to-r from-transparent via-amber-300 to-transparent"
+          ></div>
+        </div>
+
+        <!-- Copyright -->
+        <div class="text-center">
+          <div class="space-y-2">
+            <p class="text-amber-700">© Copyright, Tea Associates.</p>
+            <a href="#" class="text-amber-600 text-sm">Privacy Policy</a>
+            <p class="text-amber-500 text-xs mt-4 font-sans">
+              Website By Fauza
+            </p>
+          </div>
+        </div>
+      </div>
+    </footer>
+
+    <!-- JS -->
+    <script src="js/main.js"></script>
+    <script src="js/slide.js"></script>
+    <script src="js/cart.js"></script>
+  </body>
+</html>

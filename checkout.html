@@ -1,0 +1,720 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Checkout - Artisan Tea</title>
+    <link
+      rel="shortcut icon"
+      href="assets/Tea_Associates_Logo_-_White_220x.svg"
+      type="image/x-icon"
+    />
+    <!-- Remix Icon -->
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/remixicon/4.6.0/remixicon.min.css"
+      integrity="sha512-XcIsjKMcuVe0Ucj/xgIXQnytNwBttJbNjltBV18IOnru2lDPe9KRRyvCXw6Y5H415vbBLRm8+q6fmLUU7DfO6Q=="
+      crossorigin="anonymous"
+      referrerpolicy="no-referrer"
+    />
+    <!-- CSS -->
+    <link rel="stylesheet" href="src/output.css" />
+  </head>
+  <body
+    class="font-federo overflow-x-hidden [&::-webkit-scrollbar]:hidden bg-white"
+  >
+    <!-- Navbar -->
+    <header
+      class="relative text-white px-4 py-6 flex justify-between items-center bg-transparent lg:bg-black/30 lg:border-b"
+    >
+      <div
+        class="border py-2 px-3 bg-black/20 rounded-4xl hover:scale-110 transition-all ease-in-out lg:hidden"
+      >
+        <a href="#" id="menu"><i class="ri-menu-line"></i></a>
+      </div>
+
+      <!-- Navbar Mobile -->
+      <nav
+        id="navbar"
+        class="fixed text-gray-500 hidden flex flex-col top-0 left-0 right-0 text-center bg-white px-10 py-10 border-b border-amber-200 gap-y-4 z-50 transform -translate-y-full transition-transform duration-500 ease-out"
+      >
+        <!-- Close Button -->
+        <div class="absolute text-left top-7 left-6">
+          <a href="#" class="text-2xl lg:hidden">
+            <i
+              id="close-nav"
+              class="ri-close-line inline-block transition-transform duration-700 hover:text-black hover:scale-125 hover:rotate-180"
+            >
+            </i>
+          </a>
+        </div>
+
+        <!-- Shop Link -->
+        <a
+          href="shop-all.html"
+          class="btn-style font-semibold text-gray-700 hover:text-amber-700 transition-all duration-500 ease-out relative group/nav mx-8 py-4 overflow-hidden"
+        >
+          <span class="relative z-10 flex items-center justify-center gap-3">
+            <i
+              class="ri-store-2-line text-lg opacity-0 -translate-x-4 group-hover/nav:opacity-100 group-hover/nav:translate-x-0 transition-all duration-300"
+            ></i>
+            Shop
+            <i
+              class="ri-arrow-right-s-line text-lg opacity-0 translate-x-4 group-hover/nav:opacity-100 group-hover/nav:translate-x-0 transition-all duration-300"
+            ></i>
+          </span>
+          <!-- Underline effect -->
+          <div
+            class="absolute bottom-0 left-1/2 transform -translate-x-1/2 w-0 h-0.5 bg-linear-to-r from-amber-400 to-amber-600 group-hover/nav:w-3/4 transition-all duration-500"
+          ></div>
+        </a>
+
+        <!-- About Link -->
+        <a
+          href="about.html"
+          class="btn-style font-semibold text-gray-700 hover:text-amber-700 transition-all duration-500 ease-out relative group/nav mx-8 py-4 overflow-hidden"
+        >
+          <span class="relative z-10 flex items-center justify-center gap-3">
+            <i
+              class="ri-information-line text-lg opacity-0 -translate-x-4 group-hover/nav:opacity-100 group-hover/nav:translate-x-0 transition-all duration-300"
+            ></i>
+            About
+            <i
+              class="ri-arrow-right-s-line text-lg opacity-0 translate-x-4 group-hover/nav:opacity-100 group-hover/nav:translate-x-0 transition-all duration-300"
+            ></i>
+          </span>
+          <div
+            class="absolute bottom-0 left-1/2 transform -translate-x-1/2 w-0 h-0.5 bg-linear-to-r from-amber-400 to-amber-600 group-hover/nav:w-3/4 transition-all duration-500"
+          ></div>
+        </a>
+
+        <!-- Contact Link -->
+        <a
+          href="#contact"
+          class="btn-style font-semibold text-gray-700 hover:text-amber-700 transition-all duration-500 ease-out relative group/nav mx-8 py-4 overflow-hidden"
+        >
+          <span class="relative z-10 flex items-center justify-center gap-3">
+            <i
+              class="ri-contacts-line text-lg opacity-0 -translate-x-4 group-hover/nav:opacity-100 group-hover/nav:translate-x-0 transition-all duration-300"
+            ></i>
+            Contact
+            <i
+              class="ri-arrow-right-s-line text-lg opacity-0 translate-x-4 group-hover/nav:opacity-100 group-hover/nav:translate-x-0 transition-all duration-300"
+            ></i>
+          </span>
+          <div
+            class="absolute bottom-0 left-1/2 transform -translate-x-1/2 w-0 h-0.5 bg-linear-to-r from-amber-400 to-amber-600 group-hover/nav:w-3/4 transition-all duration-500"
+          ></div>
+        </a>
+
+        <!-- Login Button -->
+        <a href="login.html" class="inline-block pt-10 group">
+          <button
+            class="relative text-black bg-linear-to-r from-amber-100 to-amber-50 py-4 px-20 uppercase text-sm font-medium btn-style hover:px-30 transition-all duration-500 ease-out overflow-hidden"
+          >
+            <span class="relative z-10 flex items-center gap-2">
+              <span
+                class="group-hover:tracking-widest transition-all duration-500"
+              >
+                log in
+              </span>
+            </span>
+
+            <div
+              class="absolute inset-0 bg-linear-to-r from-amber-200 to-amber-100 transform -translate-x-full group-hover:translate-x-0 transition-transform duration-700"
+            ></div>
+
+            <div
+              class="absolute inset-0 border-2 border-transparent group-hover:border-amber-300 rounded-2xl transition-all duration-300"
+            ></div>
+          </button>
+        </a>
+
+        <!-- Create Account -->
+        <div class="text-black group/account">
+          <p
+            class="relative inline-flex items-center justify-center gap-2 px-8 py-3"
+          >
+            <span class="text-gray-600 text-sm">no account yet?</span>
+            <a href="login.html" class="relative group/span">
+              <span
+                class="relative z-10 font-semibold text-blue-600 hover:text-blue-700 transition-colors duration-300 flex items-center gap-1"
+              >
+                create account
+              </span>
+              <!-- Double underline effect -->
+              <span
+                class="absolute -bottom-1 left-0 w-full h-0.5 bg-blue-200/50 transform scale-x-0 group-hover/span:scale-x-100 transition-transform duration-500 origin-left"
+              ></span>
+              <span
+                class="absolute -bottom-1 left-0 w-0 h-0.5 bg-blue-500 group-hover/span:w-full transition-all duration-500 delay-100"
+              ></span>
+            </a>
+          </p>
+        </div>
+      </nav>
+
+      <!-- Desktop Navbar -->
+      <nav class="hidden lg:flex items-center space-x-8">
+        <a
+          href="shop-all.html"
+          class="text-white hover:text-amber-100 transition-colors duration-300 relative group/nav"
+        >
+          <span class="flex items-center gap-2 mr-4"> Shop </span>
+          <div
+            class="absolute bottom-0 left-0 w-0 h-0.5 bg-amber-100 group-hover/nav:w-full transition-all duration-500"
+          ></div>
+        </a>
+
+        <a
+          href="about.html"
+          class="text-white hover:text-amber-100 transition-colors duration-300 relative group/nav"
+        >
+          <span class="flex items-center gap-2 mr-4"> About </span>
+          <div
+            class="absolute bottom-0 left-0 w-0 h-0.5 bg-amber-100 group-hover/nav:w-full transition-all duration-500"
+          ></div>
+        </a>
+
+        <a
+          href="#contact"
+          class="text-white hover:text-amber-100 transition-colors duration-300 relative group/nav"
+        >
+          <span class="flex items-center gap-2 mr-4"> Contact </span>
+          <div
+            class="absolute bottom-0 left-0 w-0 h-0.5 bg-amber-100 group-hover/nav:w-full transition-all duration-500"
+          ></div>
+        </a>
+      </nav>
+
+      <!-- Logo -->
+      <div class="absolute left-1/2 transform -translate-x-1/2 z-10">
+        <a
+          href="index.html"
+          class="w-18 h-18 bg-black/20 rounded-full flex items-center justify-center p-1 border-2 border-white hover:scale-110 transition-all ease-in-out lg:w-20 lg:h-20 lg:bg-transparent lg:border-0 group/logo"
+        >
+          <img
+            src="assets/Tea_Associates_Logo_-_White_220x.svg"
+            alt="Artisan Tea Logo"
+            class="max-w-full h-auto group-hover/logo:scale-105 transition-transform duration-500"
+          />
+        </a>
+      </div>
+
+      <!-- Desktop Right -->
+      <div class="hidden lg:flex items-center ml-96 pl-96">
+        <a href="login.html" class="inline-block group">
+          <button
+            class="relative text-black bg-linear-to-r from-amber-100 to-amber-50 py-2 px-6 uppercase text-sm font-medium btn-style hover:shadow-lg transition-all duration-500 ease-out overflow-hidden"
+          >
+            <span class="relative z-10 flex items-center gap-2">
+              <span
+                class="group-hover:tracking-wider transition-all duration-300"
+              >
+                log in
+              </span>
+              <i
+                class="ri-arrow-right-line text-sm opacity-0 group-hover:opacity-100 group-hover:translate-x-1 transition-all duration-300"
+              ></i>
+            </span>
+            <div
+              class="absolute inset-0 bg-linear-to-r from-amber-200 to-amber-100 transform -translate-x-full group-hover:translate-x-0 transition-transform duration-700"
+            ></div>
+            <div
+              class="absolute inset-0 border-2 border-transparent group-hover:border-amber-300 rounded-2xl transition-all duration-300"
+            ></div>
+          </button>
+        </a>
+      </div>
+
+      <div
+        id="cart"
+        class="border py-2 px-3 bg-black/20 rounded-4xl hover:scale-110 transition-all ease-in-out"
+      >
+        <a href="#"><i class="ri-shopping-bag-line"></i></a>
+      </div>
+
+      <span
+        id="cart-count"
+        class="absolute top-5 right-2 bg-white text-black text-xs rounded-full w-5 h-5 flex items-center justify-center"
+        >0
+      </span>
+
+      <!-- Cart -->
+      <nav
+        id="cart-nav"
+        class="fixed text-gray-500 hidden flex flex-col top-0 left-0 right-0 text-center bg-white px-10 py-10 border-b border-amber-200 gap-y-4 z-50 transform -translate-y-full transition-transform duration-500 ease-out"
+      >
+        <!-- Close Button -->
+        <div class="absolute text-left top-7 right-6">
+          <a href="#" class="text-2xl">
+            <i
+              id="close-cart"
+              class="ri-close-line inline-block transition-transform duration-700 hover:text-black hover:scale-125 hover:rotate-180"
+            >
+            </i>
+          </a>
+        </div>
+
+        <!-- Head -->
+        <div class="flex space-x-10 border-b pb-5">
+          <h3 class="text-2xl">Cart</h3>
+          <a href="shop-all.html" class="inline-block group">
+            <button
+              class="relative text-black bg-linear-to-r from-amber-100 to-amber-50 py-2 px-6 uppercase text-sm font-medium btn-style hover:shadow-lg transition-all duration-500 ease-out overflow-hidden"
+            >
+              <span class="relative z-10 flex items-center gap-2">
+                <span
+                  class="group-hover:tracking-wider transition-all duration-300"
+                >
+                  continue shopping
+                </span>
+                <i
+                  class="ri-arrow-right-line text-sm opacity-0 group-hover:opacity-100 group-hover:translate-x-1 transition-all duration-300"
+                ></i>
+              </span>
+              <div
+                class="absolute inset-0 bg-linear-to-r from-amber-200 to-amber-100 transform -translate-x-full group-hover:translate-x-0 transition-transform duration-700"
+              ></div>
+              <div
+                class="absolute inset-0 border-2 border-transparent group-hover:border-amber-300 rounded-2xl transition-all duration-300"
+              ></div>
+            </button>
+          </a>
+        </div>
+
+        <!-- Card -->
+        <div
+          id="cart-items-container"
+          class="max-h-80 overflow-y-auto text-center px-2"
+        >
+          <div class="py-12">
+            <i class="ri-shopping-bag-line text-4xl text-gray-300 mb-4"></i>
+            <p class="text-gray-500">Your cart is empty</p>
+            <a href="shop-all.html" class="inline-block mt-4 group">
+              <button
+                class="relative text-black bg-linear-to-r from-amber-100 to-amber-50 py-2 px-6 uppercase text-sm font-medium btn-style hover:shadow-lg transition-all duration-500 ease-out overflow-hidden"
+              >
+                <span class="relative z-10 flex items-center gap-2">
+                  <span
+                    class="group-hover:tracking-wider transition-all duration-300"
+                  >
+                    start shopping
+                  </span>
+                  <i
+                    class="ri-arrow-right-line text-sm opacity-0 group-hover:opacity-100 group-hover:translate-x-1 transition-all duration-300"
+                  ></i>
+                </span>
+                <div
+                  class="absolute inset-0 bg-linear-to-r from-amber-200 to-amber-100 transform -translate-x-full group-hover:translate-x-0 transition-transform duration-700"
+                ></div>
+                <div
+                  class="absolute inset-0 border-2 border-transparent group-hover:border-amber-300 rounded-2xl transition-all duration-300"
+                ></div>
+              </button>
+            </a>
+          </div>
+        </div>
+
+        <!-- Bottom -->
+        <div id="cart-bottom" class="flex flex-col">
+          <div class="flex justify-between py-5">
+            <p class="font-sans">Sub Total</p>
+            <p id="cart-subtotal" class="font-sans">$0.00</p>
+          </div>
+          <a href="checkout.html" class="inline-block pt-5 group">
+            <button
+              class="relative text-black bg-linear-to-r from-amber-100 to-amber-50 py-4 px-20 uppercase text-sm font-medium btn-style hover:px-30 transition-all duration-500 ease-out overflow-hidden"
+            >
+              <span class="relative z-10 flex items-center gap-2">
+                <span
+                  class="group-hover:tracking-widest transition-all duration-500"
+                >
+                  check out
+                </span>
+              </span>
+
+              <div
+                class="absolute inset-0 bg-linear-to-r from-amber-200 to-amber-100 transform -translate-x-full group-hover:translate-x-0 transition-transform duration-700"
+              ></div>
+
+              <div
+                class="absolute inset-0 border-2 border-transparent group-hover:border-amber-300 rounded-2xl transition-all duration-300"
+              ></div>
+            </button>
+          </a>
+        </div>
+      </nav>
+    </header>
+
+    <!-- Head -->
+    <div
+      class="bg-linear-to-r from-amber-50 to-amber-100/30 py-12 px-4 border-b border-amber-200"
+    >
+      <div class="max-w-6xl mx-auto text-center">
+        <h1 class="text-4xl md:text-5xl font-federo text-gray-800 mb-3">
+          Checkout
+        </h1>
+      </div>
+    </div>
+
+    <!-- Main Section -->
+    <section class="py-12 px-4">
+      <div class="max-w-6xl mx-auto grid grid-cols-1 lg:grid-cols-3 gap-8">
+        <!-- Left Column -->
+        <div class="lg:col-span-2 space-y-6">
+          <!-- Contact Info -->
+          <div
+            class="bg-white rounded-2xl border border-amber-100 p-6 shadow-sm"
+          >
+            <div class="flex items-center gap-3 mb-4 pb-3 border-b">
+              <div
+                class="w-8 h-8 bg-amber-500 rounded-full flex items-center justify-center text-white font-bold text-sm"
+              >
+                1
+              </div>
+              <h2 class="text-xl font-bold text-gray-800">
+                Contact Information
+              </h2>
+            </div>
+
+            <div class="space-y-4">
+              <div class="grid grid-cols-1 md:grid-cols-2 gap-4">
+                <div>
+                  <input
+                    type="text"
+                    placeholder="First Name"
+                    class="w-full px-4 py-3 border border-amber-200 rounded-xl focus:ring-2 focus:ring-amber-500 focus:border-transparent outline-none transition-all duration-300"
+                  />
+                </div>
+                <div>
+                  <input
+                    type="text"
+                    placeholder="Last Name"
+                    class="w-full px-4 py-3 border border-amber-200 rounded-xl focus:ring-2 focus:ring-amber-500 focus:border-transparent outline-none transition-all duration-300"
+                  />
+                </div>
+              </div>
+
+              <div>
+                <input
+                  type="email"
+                  placeholder="Email Address"
+                  class="w-full px-4 py-3 border border-amber-200 rounded-xl focus:ring-2 focus:ring-amber-500 focus:border-transparent outline-none transition-all duration-300"
+                />
+              </div>
+
+              <div>
+                <input
+                  type="tel"
+                  placeholder="Phone Number"
+                  class="w-full px-4 py-3 border border-amber-200 rounded-xl focus:ring-2 focus:ring-amber-500 focus:border-transparent outline-none transition-all duration-300"
+                />
+              </div>
+            </div>
+          </div>
+
+          <!-- Shipping Address -->
+          <div
+            class="bg-white rounded-2xl border border-amber-100 p-6 shadow-sm"
+          >
+            <div class="flex items-center gap-3 mb-4 pb-3 border-b">
+              <div
+                class="w-8 h-8 bg-amber-500 rounded-full flex items-center justify-center text-white font-bold text-sm"
+              >
+                2
+              </div>
+              <h2 class="text-xl font-bold text-gray-800">Shipping Address</h2>
+            </div>
+
+            <div class="space-y-4">
+              <div>
+                <label class="block text-sm font-medium text-gray-700 mb-1"
+                  >Country / Region</label
+                >
+                <select
+                  class="w-full px-4 py-3 border border-amber-200 rounded-xl focus:ring-2 focus:ring-amber-500 focus:border-transparent outline-none transition-all duration-300 bg-white"
+                >
+                  <option>Australia</option>
+                  <option>United States</option>
+                  <option>Indonesia</option>
+                </select>
+              </div>
+
+              <div>
+                <label class="block text-sm font-medium text-gray-700 mb-1"
+                  >Address</label
+                >
+                <input
+                  type="text"
+                  placeholder="House number and street name"
+                  class="w-full px-4 py-3 border border-amber-200 rounded-xl focus:ring-2 focus:ring-amber-500 focus:border-transparent outline-none transition-all duration-300"
+                />
+              </div>
+
+              <div class="grid grid-cols-1 md:grid-cols-3 gap-4">
+                <div>
+                  <input
+                    type="text"
+                    placeholder="City"
+                    class="w-full px-4 py-3 border border-amber-200 rounded-xl focus:ring-2 focus:ring-amber-500 focus:border-transparent outline-none transition-all duration-300"
+                  />
+                </div>
+                <div>
+                  <input
+                    type="text"
+                    placeholder="State/Territory"
+                    class="w-full px-4 py-3 border border-amber-200 rounded-xl focus:ring-2 focus:ring-amber-500 focus:border-transparent outline-none transition-all duration-300"
+                  />
+                </div>
+                <div>
+                  <input
+                    type="text"
+                    placeholder="Postcode"
+                    class="w-full px-4 py-3 border border-amber-200 rounded-xl focus:ring-2 focus:ring-amber-500 focus:border-transparent outline-none transition-all duration-300"
+                  />
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Delivery Method -->
+          <div
+            class="bg-white rounded-2xl border border-amber-100 p-6 shadow-sm"
+          >
+            <div class="flex items-center gap-3 mb-4 pb-3 border-b">
+              <div
+                class="w-8 h-8 bg-amber-500 rounded-full flex items-center justify-center text-white font-bold text-sm"
+              >
+                3
+              </div>
+              <h2 class="text-xl font-bold text-gray-800">Delivery</h2>
+            </div>
+
+            <div class="space-y-3">
+              <label
+                class="flex items-center justify-between p-4 border-2 border-amber-200 rounded-xl cursor-pointer hover:border-amber-300 has-checked:border-amber-500 has-checked:bg-amber-50 transition-all"
+              >
+                <div class="flex items-center gap-3">
+                  <input
+                    type="radio"
+                    name="shipping"
+                    class="peer sr-only"
+                    checked
+                  />
+                  <div
+                    class="w-5 h-5 border-2 border-amber-400 rounded-full peer-checked:bg-amber-500 peer-checked:border-amber-500 flex items-center justify-center"
+                  >
+                    <div
+                      class="w-2 h-2 bg-white rounded-full peer-checked:block hidden"
+                    ></div>
+                  </div>
+                  <div>
+                    <p class="font-medium text-gray-800">Ship</p>
+                  </div>
+                </div>
+                <i class="ri-truck-line text-2xl text-amber-500"></i>
+              </label>
+
+              <label
+                class="flex items-center justify-between p-4 border-2 border-amber-200 rounded-xl cursor-pointer hover:border-amber-300 has-checked:border-amber-500 has-checked:bg-amber-50 transition-all"
+              >
+                <div class="flex items-center gap-3">
+                  <input type="radio" name="shipping" class="peer sr-only" />
+                  <div
+                    class="w-5 h-5 border-2 border-amber-400 rounded-full peer-checked:bg-amber-500 peer-checked:border-amber-500 flex items-center justify-center"
+                  >
+                    <div
+                      class="w-2 h-2 bg-white rounded-full peer-checked:block hidden"
+                    ></div>
+                  </div>
+                  <div>
+                    <p class="font-medium text-gray-800">Pick Up</p>
+                  </div>
+                </div>
+                <i class="ri-store-2-line text-2xl text-amber-500"></i>
+              </label>
+            </div>
+          </div>
+
+          <!-- Payment Method -->
+          <div
+            class="bg-white rounded-2xl border border-amber-100 p-6 shadow-sm"
+          >
+            <div class="flex items-center gap-3 mb-4 pb-3 border-b">
+              <div
+                class="w-8 h-8 bg-amber-500 rounded-full flex items-center justify-center text-white font-bold text-sm"
+              >
+                4
+              </div>
+              <h2 class="text-xl font-bold text-gray-800">Payment Method</h2>
+            </div>
+
+            <div class="space-y-3">
+              <label
+                class="flex items-center justify-between p-4 border-2 border-amber-200 rounded-xl cursor-pointer hover:border-amber-300 has-checked:border-amber-500 has-checked:bg-amber-50 transition-all"
+              >
+                <div class="flex items-center gap-3">
+                  <input
+                    type="radio"
+                    name="payment"
+                    class="peer sr-only"
+                    checked
+                  />
+                  <div
+                    class="w-5 h-5 border-2 border-amber-400 rounded-full peer-checked:bg-amber-500 peer-checked:border-amber-500 flex items-center justify-center"
+                  >
+                    <div
+                      class="w-2 h-2 bg-white rounded-full peer-checked:block hidden"
+                    ></div>
+                  </div>
+                  <div class="flex items-center gap-2">
+                    <span class="font-medium text-gray-800">Credit Card</span>
+                  </div>
+                </div>
+                <div class="flex gap-1">
+                  <i class="ri-visa-line text-xl text-gray-500"></i>
+                  <i class="ri-mastercard-line text-xl text-gray-500"></i>
+                </div>
+              </label>
+
+              <label
+                class="flex items-center p-4 border-2 border-amber-200 rounded-xl cursor-pointer hover:border-amber-300 has-checked:border-amber-500 has-checked:bg-amber-50 transition-all"
+              >
+                <div class="flex items-center gap-3">
+                  <input type="radio" name="payment" class="peer sr-only" />
+                  <div
+                    class="w-5 h-5 border-2 border-amber-400 rounded-full peer-checked:bg-amber-500 peer-checked:border-amber-500 flex items-center justify-center"
+                  >
+                    <div
+                      class="w-2 h-2 bg-white rounded-full peer-checked:block hidden"
+                    ></div>
+                  </div>
+                  <div class="flex items-center gap-2">
+                    <span class="font-medium text-gray-800">PayPal</span>
+                  </div>
+                </div>
+              </label>
+
+              <label
+                class="flex items-center p-4 border-2 border-amber-200 rounded-xl cursor-pointer hover:border-amber-300 has-checked:border-amber-500 has-checked:bg-amber-50 transition-all"
+              >
+                <div class="flex items-center gap-3">
+                  <input type="radio" name="payment" class="peer sr-only" />
+                  <div
+                    class="w-5 h-5 border-2 border-amber-400 rounded-full peer-checked:bg-amber-500 peer-checked:border-amber-500 flex items-center justify-center"
+                  >
+                    <div
+                      class="w-2 h-2 bg-white rounded-full peer-checked:block hidden"
+                    ></div>
+                  </div>
+                  <div class="flex items-center gap-2">
+                    <span class="font-medium text-gray-800">Bank Deposit</span>
+                  </div>
+                </div>
+              </label>
+
+              <!-- Card Details -->
+              <div class="mt-4 pt-4 border-t border-amber-100 space-y-4">
+                <div>
+                  <input
+                    type="text"
+                    placeholder="Card Number"
+                    class="w-full px-4 py-3 border border-amber-200 rounded-xl focus:ring-2 focus:ring-amber-500 focus:border-transparent outline-none transition-all duration-300"
+                  />
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Order Notes -->
+          <div
+            class="bg-white rounded-2xl border border-amber-100 p-6 shadow-sm"
+          >
+            <label class="block text-sm font-medium text-gray-700 mb-2"
+              >Order Notes (Optional)</label
+            >
+            <textarea
+              rows="3"
+              placeholder="Special instructions for your order..."
+              class="w-full px-4 py-3 border border-amber-200 rounded-xl focus:ring-2 focus:ring-amber-500 focus:border-transparent outline-none transition-all duration-300 font-sans"
+            ></textarea>
+          </div>
+        </div>
+
+        <!-- Right -->
+        <div class="lg:col-span-1">
+          <div
+            class="bg-white rounded-2xl border border-amber-200 p-6 shadow-md sticky top-24"
+          >
+            <h2 class="text-xl font-bold text-gray-800 mb-4 pb-3 border-b">
+              Your Order
+            </h2>
+
+            <!-- Order Items Container -->
+            <div
+              id="checkout-items-container"
+              class="space-y-4 max-h-80 overflow-y-auto mb-4 pr-2"
+            >
+              <div class="text-center py-6 text-gray-500 font-sans">
+                <i class="ri-shopping-bag-line text-3xl text-gray-300 mb-2"></i>
+                <p>No items in cart</p>
+              </div>
+            </div>
+
+            <!-- Summary -->
+            <div class="border-t border-amber-100 pt-4 space-y-2">
+              <div class="flex justify-between text-sm">
+                <span class="text-gray-600 font-sans">Subtotal</span>
+                <span id="checkout-subtotal" class="font-semibold text-gray-800"
+                  >$0.00</span
+                >
+              </div>
+            </div>
+
+            <div
+              class="flex justify-between text-lg font-bold mt-4 pt-4 border-t border-amber-200"
+            >
+              <span class="text-gray-800">Total</span>
+              <span id="checkout-total" class="text-amber-700">$0.00</span>
+            </div>
+
+            <!-- Place Order Button -->
+            <button
+              id="place-order-btn"
+              class="relative w-full bg-linear-to-r from-amber-500 to-amber-600 text-white py-4 mt-6 uppercase font-bold rounded-2xl hover:from-amber-600 hover:to-amber-700 hover:shadow-xl hover:border-3 hover:border-amber-200 hover:-translate-y-1 transition-all duration-500 ease-out overflow-hidden group/checkout"
+            >
+              <span
+                class="relative z-10 flex items-center justify-center gap-2"
+              >
+                <span
+                  class="group-hover/checkout:tracking-wider transition-all duration-300"
+                  >Pay Now</span
+                >
+              </span>
+              <div
+                class="absolute inset-0 bg-linear-to-r from-amber-600 to-amber-700 transform -translate-x-full group-hover/checkout:translate-x-0 transition-transform duration-700"
+              ></div>
+            </button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-linear-to-b from-amber-50 to-white pt-12 pb-8 px-4">
+      <div class="max-w-6xl mx-auto text-center">
+        <div class="text-center">
+          <p class="text-amber-700">© Copyright, Tea Associates.</p>
+          <a href="#" class="text-amber-600 text-sm">Privacy Policy</a>
+          <p class="text-amber-500 text-xs mt-4 font-sans">Website By Fauza</p>
+        </div>
+      </div>
+    </footer>
+
+    <!-- JS -->
+    <script src="js/main.js"></script>
+    <script src="js/cart.js"></script>
+    <script src="js/checkout.js"></script>
+  </body>
+</html>

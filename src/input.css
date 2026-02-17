@@ -1,0 +1,23 @@
+@import url("https://fonts.googleapis.com/css2?family=Federo&display=swap");
+@import "tailwindcss";
+
+@theme {
+  --font-federo: "Federo", sans-serif;
+}
+
+@layer components {
+  .btn-style {
+    @apply py-2 px-4 rounded-2xl;
+  }
+
+  .error {
+    color: #ef4444;
+    font-size: 0.875rem;
+    margin-top: 0.25rem;
+    display: none;
+  }
+
+  .error.show {
+    display: block;
+  }
+}
